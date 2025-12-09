@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data (too large for Git)
+data/raw/*.gz
+data/processed/*.pt
+!data/processed/.gitkeep
+
+# Results
+results/*.pt
+results/*.json
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ESM model cache
+.cache/
+checkpoints/
+
